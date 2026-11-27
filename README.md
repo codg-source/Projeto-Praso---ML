@@ -19,6 +19,21 @@ Conforme especificação do projeto, serão implementados, tunados e comparados 
 ## Explicabilidade:
 Conforme os ensinamentos da cadeira, é preciso fazer a explicabilidade dos modelos. Destacando a Importância das variáveis e valores SHAP (Feature Importance e Impacto Individual).
 
-## 📁 Estrutura de Notebooks de EDA
-- `EDA_Clientes.ipynb`: Análise Exploratória e Diagnóstico do conjunto de dados cadastrais/aplicação (`credito_aplicacao_clientes_final.csv`).
-- `EDA_Pedidos.ipynb`: Análise Exploratória e Diagnóstico do conjunto comportamental de transações e pagamentos (`credito_comportamental_pedidos_final.csv`).
+## 📁 Estrutura de Diretórios e Notebooks
+
+### 📂 `Clientes/` (Análise Cadastral e Tratamento de Dados)
+- `EDA_Clientes.ipynb`: Notebook completo original mantido integralmente para referência e validação cruzada.
+- `1_EDA_Clientes_Univariada.ipynb`: Compreensão estrutural, mapeamento de valores faltantes (MNAR), análise da variável alvo e estatísticas descritivas univariadas (paramétricas, não-paramétricas e diversidade).
+- `2_EDA_Clientes_Bivariada.ipynb`: Mapeamento relacional bivariado contra o target em 3 frentes (Qui-Quadrado/Cramér's V, Mann-Whitney U e matrizes de correlação Spearman/Pearson).
+- `3_EDA_Clientes_Multivariada.ipynb`: Agrupamento hierárquico multivariado (*Clustermap* com dendrograma duplo) e auditoria de qualidade/inconsistências de birô.
+- `4_Tratamento_Dados_Clientes.ipynb`: Pipeline de pré-processamento Scikit-Learn e engenharia de features orientada às evidências da EDA.
+
+### 📂 `Pedidos/` (Análise Comportamental)
+- `EDA_Pedidos.ipynb`: Análise exploratória e diagnóstico do conjunto transacional de histórico de pedidos e pontualidade de pagamentos (`credito_comportamental_pedidos_final.csv`).
+
+### 📂 `data/` (Documentação e Relatórios Técnicos)
+- `Relatorio_Analise_Univariada_Praso.pdf`: Relatório formal de 4 páginas da análise univariada.
+- `Relatorio_Analise_Bivariada_Praso.pdf`: Relatório formal de 4 páginas da análise bivariada.
+- `Relatorio_Analise_Multivariada_Praso.pdf`: Relatório formal de 4 páginas da análise multivariada e auditoria.
+- `CONTEXT_PROJETO.md`: Documento vivo de contexto geral e histórico do projeto.
+- `datasets/`: Diretório com as bases de dados brutas originais (inalteradas).
