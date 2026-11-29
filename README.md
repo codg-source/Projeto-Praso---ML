@@ -21,12 +21,18 @@ Conforme os ensinamentos da cadeira, é preciso fazer a explicabilidade dos mode
 
 ## 📁 Estrutura de Diretórios e Notebooks
 
-### 📂 `Clientes/` (Análise Cadastral e Tratamento de Dados)
-- `EDA_Clientes.ipynb`: Notebook completo original mantido integralmente para referência e validação cruzada.
-- `1_EDA_Clientes_Univariada.ipynb`: Compreensão estrutural, mapeamento de valores faltantes (MNAR), análise da variável alvo e estatísticas descritivas univariadas (paramétricas, não-paramétricas e diversidade).
-- `2_EDA_Clientes_Bivariada.ipynb`: Mapeamento relacional bivariado contra o target em 3 frentes (Qui-Quadrado/Cramér's V, Mann-Whitney U e matrizes de correlação Spearman/Pearson).
-- `3_EDA_Clientes_Multivariada.ipynb`: Agrupamento hierárquico multivariado (*Clustermap* com dendrograma duplo) e auditoria de qualidade/inconsistências de birô.
-- `4_Tratamento_Dados_Clientes.ipynb`: Pipeline de pré-processamento Scikit-Learn e engenharia de features orientada às evidências da EDA.
+### 📂 `Clientes/` (Análise Cadastral, Tratamento de Dados e Modelagem)
+- `4_Tratamento_Dados_Clientes.ipynb`: Pipeline Scikit-Learn de pré-processamento e engenharia de features oficial.
+- **📁 `Clientes/EDA/` (Cadernos de Diagnóstico Exploratório):**
+  - `EDA_Clientes.ipynb`: Notebook completo original mantido integralmente para referência e validação cruzada.
+  - `1_EDA_Clientes_Univariada.ipynb`: Compreensão estrutural, nulos (MNAR), target e distribuições univariadas.
+  - `2_EDA_Clientes_Bivariada.ipynb`: Mapeamento relacional bivariado (Qui-Quadrado, Mann-Whitney U e correlações).
+  - `3_EDA_Clientes_Multivariada.ipynb`: Agrupamento hierárquico multivariado (*Clustermap*) e auditoria de qualidade/birô.
+- **📁 `Clientes/Modelos/` (Modelagem Preditiva Supervisionada):**
+  - `1_Regressao_Logistica.ipynb`: Baseline linear/probabilístico interpretável (ROC-AUC Teste: 0.7625).
+  - `2_KNN.ipynb`: Modelo baseado em distância geométrica (ROC-AUC Teste: 0.7100).
+  - `3_Random_Forest.ipynb`: Ensemble por Bagging de árvores de decisão (ROC-AUC Teste: 0.7470).
+  - `4_XGBoost.ipynb`: Gradient Boosting de alta performance (ROC-AUC Teste: 0.7894).
 
 ### 📂 `Pedidos/` (Análise Comportamental)
 - `EDA_Pedidos.ipynb`: Análise exploratória e diagnóstico do conjunto transacional de histórico de pedidos e pontualidade de pagamentos (`credito_comportamental_pedidos_final.csv`).
