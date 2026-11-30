@@ -72,23 +72,20 @@ Projeto-Praso---ML/
 │       ├── 4_XGBoost.ipynb                    # Base + RandomizedSearchCV
 │       ├── 5_Comparacao_e_Calibracao.ipynb    # Comparativo consolidado + Platt/Isotônica
 │       └── 6_Esteira_4_Tiers_e_Explicabilidade_SHAP.ipynb
-├── Pedidos/                                   # Fluxo 2: Modelo Comportamental (Recorrentes)
-│   ├── 4_Tratamento_Dados_Pedidos.ipynb       # Agregação de pedidos + join cadastral (52 features)
-│   ├── EDA/
-│   │   ├── EDA_Pedidos.ipynb                  # Notebook original de referência
-│   │   ├── 1_EDA_Pedidos_Univariada.ipynb     # Estrutural, cobertura, target pós-join e univariada
-│   │   ├── 2_EDA_Pedidos_Bivariada.ipynb      # Qui-Quadrado, Mann-Whitney, Heatmap e correlações
-│   │   └── 3_EDA_Pedidos_Multivariada.ipynb   # Clustermap, interação Birô × Praso e anomalias
-│   └── Modelos/
-│       ├── 1_Regressao_Logistica.ipynb        # Base + GridSearchCV
-│       ├── 2_KNN.ipynb                        # Base + GridSearchCV
-│       ├── 3_Random_Forest.ipynb              # Base + RandomizedSearchCV
-│       ├── 4_XGBoost.ipynb                    # Base + RandomizedSearchCV
-│       ├── 5_Comparacao_e_Calibracao.ipynb    # Comparativo consolidado + Platt/Isotônica
-│       └── 6_Esteira_4_Tiers_e_Explicabilidade_SHAP.ipynb
-└── producao/                                  # Relatório técnico final em LaTeX (IEEEtran)
-    ├── texto_final.tex
-    └── imagens/                               # Figuras exportadas para compilação no Overleaf
+└── Pedidos/                                   # Fluxo 2: Modelo Comportamental (Recorrentes)
+    ├── 4_Tratamento_Dados_Pedidos.ipynb       # Agregação de pedidos + join cadastral (52 features)
+    ├── EDA/
+    │   ├── EDA_Pedidos.ipynb                  # Notebook original de referência
+    │   ├── 1_EDA_Pedidos_Univariada.ipynb     # Estrutural, cobertura, target pós-join e univariada
+    │   ├── 2_EDA_Pedidos_Bivariada.ipynb      # Qui-Quadrado, Mann-Whitney, Heatmap e correlações
+    │   └── 3_EDA_Pedidos_Multivariada.ipynb   # Clustermap, interação Birô × Praso e anomalias
+    └── Modelos/
+        ├── 1_Regressao_Logistica.ipynb        # Base + GridSearchCV
+        ├── 2_KNN.ipynb                        # Base + GridSearchCV
+        ├── 3_Random_Forest.ipynb              # Base + RandomizedSearchCV
+        ├── 4_XGBoost.ipynb                    # Base + RandomizedSearchCV
+        ├── 5_Comparacao_e_Calibracao.ipynb    # Comparativo consolidado + Platt/Isotônica
+        └── 6_Esteira_4_Tiers_e_Explicabilidade_SHAP.ipynb
 ```
 
 > **Nota:** A pasta `data/` (contendo `data/datasets/` com os CSVs brutos e `data/processed*` com os artefatos gerados pelos notebooks) é criada localmente conforme as instruções em [`COMO_EXECUTAR.md`](COMO_EXECUTAR.md).

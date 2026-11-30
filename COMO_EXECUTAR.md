@@ -134,4 +134,3 @@ Abra o projeto no VS Code (selecionando o kernel `.venv`) ou inicie o JupyterLab
 
 * **`FileNotFoundError` ao carregar os CSVs:** Verifique se os dois arquivos estão exatamente em `data/datasets/` com os nomes corretos e se você executou o notebook `4_Tratamento_Dados_*.ipynb` antes da pasta `Modelos/`.
 * **Kernel do Jupyter não enxerga as bibliotecas instaladas:** No VS Code, clique no seletor de Kernel (canto superior direito do notebook) e escolha o interpretador dentro da pasta `.venv`.
-* **Relatório em LaTeX (`producao/texto_final.tex`):** Pode ser compilado diretamente no [Overleaf](https://www.overleaf.com/) enviando `texto_final.tex` e a pasta `producao/imagens/` com as figuras geradas.
